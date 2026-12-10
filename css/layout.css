@@ -26,7 +26,7 @@ body{
     font-style: normal;
     /*Cuerpo*/
     background-color: var(--background-color);
-    max-width: 1440px;
+    max-width: 100%;
     margin: auto;
 }
 @font-face {
@@ -95,14 +95,18 @@ span{
     gap: 30px;
 }
 .nav-list li a{
-    font-size: 30px;
+    font-size: 21px;
     color: white;
 }
 
-.WhatsApp-icon{
+.nav-list li a:hover{
+    color:aquamarine;
+}
+
+.Instagram-icon{
     margin: 10px;
-    height: 70px;
-    width: 70px;
+    height: 80px;
+    width: 80px;
 }
 /*Footer*/
 .text-neon{

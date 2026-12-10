@@ -1,0 +1,88 @@
+/*imports*/
+@import 'layout.css';
+
+/*Ubicaciones carts*/
+.ubications-container{
+    justify-content: space-between;
+    display: flex;
+    margin: 5rem 20px;
+}
+
+.ubication-image{
+    position: relative;
+    width: 100%;
+    height: 280px;
+}
+.ubication-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+.ubication-image a{
+    position: absolute;
+    width: 100%;
+    font-size: 18px;
+    border-radius: 60px;
+    padding: 2px 0;
+    bottom:0;
+}
+.ubication-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 250px;
+}
+.ubication-content p{
+    margin:0;
+}
+.ubication-sub-title{
+    background-color: var(--color--terciario);
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 5px 0;
+    width: 100%;
+}
+.ico-line{
+    text-align: left;
+    margin-bottom: 15px;
+}
+.ico-line img{max-height: 30px;}
+.ico-line p{margin-left: 5px;}
+.ico-line a{color: black;}
+
+.text-weekend{
+    text-align: center;
+    font-size: 20px;
+    margin: 5rem;
+}
+
+/*Ubicaciomes responsive*/
+@media (max-width: 1260px) {
+    .ubications-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        gap: 2rem;
+    }
+    .cart{max-width: 400px;}
+    .ico-line img{max-height: 40px;}
+    .btn{
+        min-height: 60px;
+    }
+    .ubication-image a{
+        font-size: 25px;
+    }
+    .ico-line p{
+        font-size: 20px;
+    }
+}
+@media (max-width: 640px) {
+    .ubications-container {
+        grid-template-columns: 1fr;
+    }
+}
